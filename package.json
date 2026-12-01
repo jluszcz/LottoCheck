@@ -15,12 +15,12 @@
 		"format:check": "prettier --check ."
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.4.12",
+		"@cloudflare/vitest-plugin": "^1.10.0",
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.13.0",
-		"globals": "^17.13.0",
-		"prettier": "3.9.10",
-		"vitest": "^5.0.5",
-		"wrangler": "^4.155.0"
+		"eslint": "^10.16.0",
+		"globals": "^17.14.0",
+		"prettier": "3.10.1",
+		"vitest": "^5.1.2",
+		"wrangler": "^4.169.0"
 	}
 }
