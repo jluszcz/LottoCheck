@@ -394,9 +394,9 @@ export default {
 	 * @returns {Promise<Response>} JSON response with lottery data and threshold information
 	 */
 	async fetch(request, env) {
-		// Every path and method used to return the full payload, which makes this
-		// an unmetered proxy to two upstream sites if the worker is ever exposed
-		// without Cloudflare Access in front of it.
+		// Answering every path and method would make this an unmetered proxy to
+		// two upstream sites if the worker is ever exposed without Cloudflare
+		// Access in front of it.
 		const url = new URL(request.url);
 		if (request.method !== 'GET' || url.pathname !== '/') {
 			return new Response(JSON.stringify({ error: 'Not found' }, null, 2), {
